@@ -39,6 +39,3 @@ brew upgrade --cask killswitch
 Cask definitions are automatically generated and published
 by the application's GitHub Actions release workflow.
 
-Source:
-https://github.com/phuchoangduy/prodigy-solutions-tech-killswitch-app
-
