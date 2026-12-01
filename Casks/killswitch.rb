@@ -1,6 +1,6 @@
 cask "killswitch" do
-  version "1.0.55"
-  sha256 "a3071aa648bfdecc6eb4abee7f62f3444116a185cf324fbf8dd19b4b3d8caec2"
+  version "1.0.56"
+  sha256 "314237390726cf7afec8a597020bd411f99b3ec667fc041434d848790a2c2792"
 
   url "https://dl.prodigysolutions.tech/killswitch/releases/v#{version}/KillSwitch_#{version}_universal.dmg"
 
